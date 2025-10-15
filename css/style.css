@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.heroInner{
+    text-align: center; 
+    padding: 9rem 3rem;
+     color: white;
+}
+.hero{
+   
+    position: relative;
+    background-color: rgba(0, 0, 0, 0.315);
+    overflow: hidden; 
+    
+}
+.heroBg{
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
